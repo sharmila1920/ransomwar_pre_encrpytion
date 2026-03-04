@@ -1,73 +1,51 @@
-# Welcome to your Lovable project
+# 🛡️ Real-Time Ransomware Detection System
 
-## Project info
+Welcome to the **Real-Time Ransomware Detection System**! This project is designed to provide a comprehensive solution for detecting ransomware attacks in real-time. By monitoring system activities and analyzing potential threats, the system aims to identify and respond to ransomware behaviors promptly, helping to safeguard valuable data and maintain system integrity.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## ✨ Features
 
-## How can I edit this code?
+- 🚨 **Real-Time Detection**: Monitors system activities to detect ransomware attacks as they happen.
+- 🔍 **Behavior Analysis**: Analyzes file and process behaviors to identify suspicious activities.
+- 🛡️ **Alert System**: Sends notifications when ransomware activities are detected.
+- 📊 **Dashboard**: Provides a user-friendly interface for monitoring system status and threat alerts.
+- 🛠️ **Customizable Rules**: Allows users to define and adjust detection rules based on their specific needs.
 
-There are several ways of editing your application.
+## 🛠️ Technology Stack
 
-**Use Lovable**
+**Backend**:
+- 🐍 **Python**
+- 🛠️ **Flask** (for handling API requests)
+- 📊 **Pandas** (for data analysis)
+- 📈 **Scikit-learn** (for machine learning algorithms)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+**Frontend**:
+- ⚛️ **React.js**
+- 🎨 **CSS** (for styling)
 
-Changes made via Lovable will be committed automatically to this repo.
+**Database**:
+- 🗄️ **SQLite**
 
-**Use your preferred IDE**
+## 🚀 Getting Started
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Follow these steps to set up the project locally.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Prerequisites
 
-Follow these steps:
+- **Python 3.8+**
+- **Node.js 14+**
+- **npm** (or yarn)
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## 📝 Usage
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+- **Monitor System Activities**: Use the dashboard to observe real-time system activity and detect potential ransomware threats.
+- **Review Alerts**: Check for alerts and notifications when suspicious activities are detected.
+- **Customize Detection Rules**: Adjust detection parameters and rules to tailor the system to your specific environment and threat landscape.
+- **Analyze Behavior**: View detailed analyses of detected behaviors to understand the nature and potential impact of threats.
 
-# Step 3: Install the necessary dependencies.
-npm i
+## 🛤️ Future Enhancements
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- 🤖 **Advanced Detection Algorithms**: Integrate more sophisticated machine learning models for improved detection accuracy.
+- 📈 **Enhanced Analytics**: Develop more comprehensive analytics and reporting features.
+- 🌐 **Cloud Integration**: Extend the system to support cloud-based monitoring and detection.
+- 🔒 **Incident Response Integration**: Add features for automated incident response and remediation.
+ by [Alejandro](https://github.com/Apatoma)
